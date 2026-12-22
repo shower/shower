@@ -39,11 +39,11 @@
 	],
 	"dependencies": {
 		"archiver": "^8.0.0",
-		"@puppeteer/browsers": "^3.3.2",
+		"@puppeteer/browsers": "^3.3.3",
 		"gh-pages": "^6.3.0",
-		"inquirer": "^15.0.0",
-		"puppeteer-core": "^26.1.0",
-		"vite": "^8.4.2",
+		"inquirer": "^16.0.1",
+		"puppeteer-core": "^26.3.0",
+		"vite": "^8.4.4",
 		"yargs": "^18.2.1"
 	},
 	"scripts": {
